@@ -1,3 +1,4 @@
+# Runs the existing pytest suite. Python 3.12 matches apple-tv-cast; this repo does not pin a version.
 name: Tests
 
 on:
